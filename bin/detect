@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+
+echo "Hevy Monorepo"
+exit 0
